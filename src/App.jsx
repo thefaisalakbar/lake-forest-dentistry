@@ -52,6 +52,8 @@ const SERVICES = [
   { icon: Activity, title: 'Root Canal Therapy', text: 'Relieve pain and save your natural tooth with comfortable, modern root canal treatment.', img: '/images/492230829_1309267157873504_3437788697730976452_n.jpg' },
   { icon: Award, title: 'Dental Implants', text: 'A permanent, natural-looking solution for missing teeth, from consultation through placement.', img: '/images/493464708_1308329417967278_732201300244090816_n.jpg' },
   { icon: Clock, title: 'Emergency Dental Care', text: 'Same-week appointments for toothaches, breaks, and other urgent dental needs.', img: '/images/531585859_1411979620935590_7068066989459225891_n.jpg' },
+  { icon: Star, title: 'Smile Gallery', text: 'Before-and-after cases showcasing cosmetic improvements and patient results.', img: '/images/487858083_1288548936611993_4024332104530437029_n.jpg' },
+  { icon: Award, title: 'Patient Education', text: 'Helpful resources and visuals to guide you through common procedures and care.', img: '/images/490451667_1296531232480430_8657939782139954621_n.jpg' },
 ]
 
 const WHY_US = [
@@ -284,8 +286,8 @@ function Services() {
             return (
               <div key={i} className="service-card group bg-surface border border-divider rounded-3xl p-6 sm:p-7 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500">
                 {svc.img && (
-                  <div className="mb-4 rounded-2xl overflow-hidden h-36 w-full bg-white/5">
-                    <img src={svc.img} alt={svc.title} className="w-full h-full object-cover" />
+                  <div className="mb-4 rounded-2xl overflow-hidden w-full bg-white/5 aspect-[4/3]">
+                    <img src={svc.img} alt={svc.title} className="w-full h-full object-cover object-center" />
                   </div>
                 )}
                 <div className="flex items-center gap-4 mb-3">
