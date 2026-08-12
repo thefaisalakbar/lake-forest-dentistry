@@ -1001,7 +1001,7 @@ function ChatLauncher() {
     <>
       {!open && showIntro && (
         <div className="fixed bottom-24 right-6 z-40 max-w-[240px] bg-surface border border-divider rounded-2xl rounded-br-md shadow-xl px-4 py-3 flex items-start gap-2 animate-float">
-          <p className="text-sm text-ink leading-snug pr-2">Hi! Ask me about our services, hours, or booking an appointment. \ud83e\uddb7</p>
+          <p className="text-sm text-ink leading-snug pr-2">Hi! Ask me about our services, hours, or booking an appointment.</p>
           <button onClick={() => setShowIntro(false)} aria-label="Dismiss" className="text-muted hover:text-ink shrink-0">
             <X className="h-3.5 w-3.5" />
           </button>
