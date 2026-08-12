@@ -7,4 +7,3 @@ dist/
 .vscode/
 package-lock.json
 /*.tgz
-public/Media/

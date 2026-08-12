@@ -44,14 +44,14 @@ const NAV_LINKS = [
 ]
 
 const SERVICES = [
-  { icon: Users, title: 'Preventive & Family Dentistry', text: 'Routine exams, cleanings, and checkups for patients of every age — from first visits to golden years.', img: '/Media/490329957_1298026772330876_8210476365884959263_n.jpg' },
-  { icon: Smile, title: 'Cosmetic Dentistry', text: 'Veneers, bonding, and smile makeovers designed to give you a smile you feel confident sharing.', img: '/Media/490358565_1298688312264722_8037346923403811189_n.jpg' },
-  { icon: Sparkles, title: 'Teeth Whitening', text: 'Professional in-office and take-home whitening to brighten your smile safely and effectively.', img: '/Media/491839997_1303043181829235_6156771929863802610_n.jpg' },
-  { icon: ShieldCheck, title: 'Restorative Care', text: 'Crowns, bridges, and fillings that restore strength, function, and comfort to damaged teeth.', img: '/Media/492013585_1308400727960147_8248330964758111586_n.jpg' },
-  { icon: Baby, title: "Children's Dentistry", text: 'Gentle, patient-friendly care that helps kids build healthy habits — and happy dental memories.', img: '/Media/492065705_1309214824545404_2707767542863879840_n.jpg' },
-  { icon: Activity, title: 'Root Canal Therapy', text: 'Relieve pain and save your natural tooth with comfortable, modern root canal treatment.', img: '/Media/492230829_1309267157873504_3437788697730976452_n.jpg' },
-  { icon: Award, title: 'Dental Implants', text: 'A permanent, natural-looking solution for missing teeth, from consultation through placement.', img: '/Media/493464708_1308329417967278_732201300244090816_n.jpg' },
-  { icon: Clock, title: 'Emergency Dental Care', text: 'Same-week appointments for toothaches, breaks, and other urgent dental needs.', img: '/Media/531585859_1411979620935590_7068066989459225891_n.jpg' },
+  { icon: Users, title: 'Preventive & Family Dentistry', text: 'Routine exams, cleanings, and checkups for patients of every age — from first visits to golden years.', img: '/images/490329957_1298026772330876_8210476365884959263_n.jpg' },
+  { icon: Smile, title: 'Cosmetic Dentistry', text: 'Veneers, bonding, and smile makeovers designed to give you a smile you feel confident sharing.', img: '/images/490358565_1298688312264722_8037346923403811189_n.jpg' },
+  { icon: Sparkles, title: 'Teeth Whitening', text: 'Professional in-office and take-home whitening to brighten your smile safely and effectively.', img: '/images/491839997_1303043181829235_6156771929863802610_n.jpg' },
+  { icon: ShieldCheck, title: 'Restorative Care', text: 'Crowns, bridges, and fillings that restore strength, function, and comfort to damaged teeth.', img: '/images/492013585_1308400727960147_8248330964758111586_n.jpg' },
+  { icon: Baby, title: "Children's Dentistry", text: 'Gentle, patient-friendly care that helps kids build healthy habits — and happy dental memories.', img: '/images/492065705_1309214824545404_2707767542863879840_n.jpg' },
+  { icon: Activity, title: 'Root Canal Therapy', text: 'Relieve pain and save your natural tooth with comfortable, modern root canal treatment.', img: '/images/492230829_1309267157873504_3437788697730976452_n.jpg' },
+  { icon: Award, title: 'Dental Implants', text: 'A permanent, natural-looking solution for missing teeth, from consultation through placement.', img: '/images/493464708_1308329417967278_732201300244090816_n.jpg' },
+  { icon: Clock, title: 'Emergency Dental Care', text: 'Same-week appointments for toothaches, breaks, and other urgent dental needs.', img: '/images/531585859_1411979620935590_7068066989459225891_n.jpg' },
 ]
 
 const WHY_US = [
