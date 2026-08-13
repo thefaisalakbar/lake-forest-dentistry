@@ -284,7 +284,7 @@ function Services() {
           {SERVICES.map((svc, i) => {
             const Icon = svc.icon
             return (
-              <div key={i} className="service-card group bg-surface border border-divider rounded-3xl p-6 sm:p-7 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500">
+              <div key={i} className="service-card relative z-10 group bg-surface border border-divider rounded-3xl p-6 sm:p-7 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500">
                 {svc.img && (
                   <div className="mb-4 rounded-2xl overflow-hidden w-full bg-white/5 aspect-[4/3]">
                     <img src={svc.img} alt={svc.title} className="w-full h-full object-cover object-center" />
