@@ -26,4 +26,6 @@ Notes
 - Images are stored in `public/images/` and referenced from `src/App.jsx`.
 - If a particular service image is not showing, check the browser console for 404s and confirm the filename in `public/images/` matches the path in `src/App.jsx`.
 
+- Confirmed thumbnails are present in `public/images/` and pushed to GitHub (2026-08-15).
+
 License: no license specified — add one if you plan to publish.
