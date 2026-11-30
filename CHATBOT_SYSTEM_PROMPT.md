@@ -3,7 +3,7 @@
 Paste the text below directly into the **System Prompt / System Message** field of the n8n AI Agent node connected to:
 
 ```
-https://n8n.thefaisalakbar.xyz/webhook/7c52a6dd-d0ef-45c8-ad81-0fc67e616197/chat
+https://jakeymac.app.n8n.cloud/webhook/152706c6-309d-4573-9330-405c154676c1/chat
 ```
 
 The website's lead-capture form sends `name`, `phone`, `email`, and `initialQuestion` alongside every `chatInput`, so the agent has patient context from the first message.
